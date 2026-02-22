@@ -1,8 +1,8 @@
 
 
-Array.prototype.myReduce = function (callback, initalState) {
+Array.prototype.myReduce = function (callback, initialState) {
 
-    let result = initalState;
+    let result = initialState;
     for (let i = 0; i < this.length; i++) {
         let cal = callback(this[i], result)
         result = cal
